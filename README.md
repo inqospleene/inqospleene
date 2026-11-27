@@ -1,8 +1,7 @@
 <div align="center">
 
-### ‼️
+###     ₍ ´ ꒳ ₎   ִ֦֤ㅤ⠀𝒦𝓲𝓼𝑠 𝓂𝑦  𓐄‌ 𝒮𝑥3⠀  ׄ ⁠⁠⁠     𝓼  ִ       
 
-uhmmm sx/sp4(w3)sx68 elvf
-#тупологрудие
+kiss kiss kiss kiss
 
 </div>

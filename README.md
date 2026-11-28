@@ -1,6 +1,8 @@
 <div align="center">
 
-###     ₍ ´ ꒳ ₎   ִ֦֤ㅤлав цем цем my  𓐄‌  ִsx3 !  ׄ ⁠⁠⁠     𝓼  ִ       
+### ₍ ´ ꒳ ₎
+
+###    ⁠⁠⁠      luv  цем  цем  my  sweetie  sx3 !  ⁠⁠⁠            
 
 kiss kiss kiss kiss
 
